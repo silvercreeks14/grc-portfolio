@@ -1,30 +1,31 @@
 # Governance, Risk, and Compliance (GRC) Portfolio
 
-A collection of GRC artifacts showing how security frameworks, risk management, policies, and technical controls work together in practice.
+A hands-on learning repository documenting practical GRC workflows, templates, and scenarios across multiple industries and security frameworks.
 
 ---
 
-## About Me
-- **Education & Training:** B.Sc. in Cybersecurity (The University of Jordan) | **Nahama Cyber Bootcamp 12** | **NCSC Masar Program**.
-- **Certifications:** CompTIA Security+ (SY0-701), AWS Certified Cloud Practitioner, Fortinet Certified Associate (FCA).
-- **Contact:** [LinkedIn](https://www.linkedin.com/in/natalia-alhijjawi/) | [nataliajehad04@gmail.com](mailto:nataliajehad04@gmail.com) | Amman, Jordan
+## Core Frameworks & Regulations
+`ISO/IEC 27001:2022` • `NIST CSF 2.0` • `SOC 2` • `CIS Controls v8` • `ISO/IEC 42001 (AI Governance)` • `PCI DSS v4.0` • `GDPR` • `HIPAA`
 
 ---
 
-## Portfolio Deliverables
+## Repository Structure
 
-### 1. Governance & Policies ([`01-Policies/`](./01-Policies/))
-Security policies, standards, and governance documents maintained in version-controlled Markdown alongside formatted PDFs.
+### 1. Control Mapping ([`01-Control-Mapping/`](./01-Control-Mapping/))
+Translating technical vulnerabilities, audit findings, and security controls into business impact, framework requirements, and verifiable audit evidence.
 
-### 2. Enterprise Risk Management ([`02-Risk-Management/`](./02-Risk-Management/))
-Risk registers, risk scoring models, treatment plans, and executive risk summaries.
+### 2. Governance & Policies ([`02-Policies/`](./02-Policies/))
+Drafting clear, practical organizational policies, standards, and acceptable use guidelines tailored to different operational environments.
 
-### 3. ISO/IEC 27001:2022 & Regulatory Compliance ([`03-ISO27001-Compliance/`](./03-ISO27001-Compliance/))
-Statements of Applicability, control mappings, gap assessments, and alignment artifacts across ISO/IEC 27001:2022 and relevant regulatory requirements.
+### 3. Risk Management ([`03-Risk-Management/`](./03-Risk-Management/))
+Risk registers, threat assessments, inherent vs. residual risk scoring, and risk treatment plans across varied business scenarios.
 
-### 4. Technical GRC & Policy-as-Code ([`04-Technical-GRC/`](./04-Technical-GRC/))
-Hands-on technical assessments, detection rules, hardening baselines, and cloud/infrastructure policy examples mapped to compliance controls.
+### 4. Third-Party Risk Management ([`04-Vendor-Risk/`](./04-Vendor-Risk/))
+Vendor due diligence reviews, security questionnaire evaluations, and SOC 2 gap analyses for third-party providers.
+
+### 5. Compliance & Gap Assessments ([`05-Gap-Assessments/`](./05-Gap-Assessments/))
+Current-state vs. target-state evaluations, maturity scoring, and phased remediation roadmaps aligned with industry standards.
 
 ---
 
-*Note: Sample data, environments, and metrics in this repository are for portfolio demonstration purposes.*
+*Note: All organizational scenarios, data, and metrics in this repository are simulated for hands-on learning and demonstration purposes.*
